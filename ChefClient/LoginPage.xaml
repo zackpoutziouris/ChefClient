@@ -3,6 +3,16 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="ChefClient.LoginPage">
 
+    <Shell.TitleView>
+        <StackLayout HorizontalOptions="CenterAndExpand" VerticalOptions="Center">
+            <Label Text="Login"
+                   FontSize="20"
+                   FontAttributes="Bold"
+                   HorizontalTextAlignment="Center" 
+                   VerticalTextAlignment="Center" />
+        </StackLayout>
+    </Shell.TitleView>
+
     <Grid RowDefinitions="Auto, Auto, Auto"
           ColumnDefinitions=".25*, .75*"
           Padding="10"
