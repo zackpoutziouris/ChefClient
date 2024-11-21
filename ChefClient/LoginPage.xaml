@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ChefClient.LoginPage">
+
+    <Grid RowDefinitions="Auto, Auto, Auto"
+          ColumnDefinitions=".25*, .75*"
+          Padding="10"
+          RowSpacing="10"
+          ColumnSpacing="10" >
+
+        <!-- Username Entry -->
+        <Label Text="Username:"
+               Grid.Row="0" />
+
+        <Entry x:Name="usernameEntry"
+               Placeholder="please enter your username..."
+               Grid.Row="0"
+               Grid.Column="2"/>
+
+        <!-- Password Entry -->
+        <Label Text="Password:"
+               Grid.Row="1" />
+
+        <Entry x:Name="passwordEntry"
+               Placeholder="please enter your password..."
+               Grid.Row="1"
+               Grid.Column="2"/>
+
+        <!-- Login Button -->
+        <Button x:Name="loginButton"
+                Grid.ColumnSpan="2"
+                Text="Login"
+                Grid.Row="2"/>
+    </Grid>
+
+
+
+
+
+</ContentPage>
