@@ -7,9 +7,11 @@ public partial class RegisterPage : ContentPage
 		InitializeComponent();
 	}
 
-	private void registerButton_Clicked(object sender, EventArgs e)
+	private void RegisterButton_Clicked(object sender, EventArgs e)
 	{
         string inputUsername = usernameEntry.Text;
         string inputPassword = passwordEntry.Text;
+
+
     }
 }
