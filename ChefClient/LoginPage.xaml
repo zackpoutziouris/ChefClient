@@ -13,39 +13,58 @@
         </StackLayout>
     </Shell.TitleView>
 
-    <Grid RowDefinitions="Auto, Auto, Auto"
-          ColumnDefinitions=".25*, .75*"
+    <VerticalStackLayout>
+        
+        <Grid RowDefinitions="Auto, Auto, Auto, Auto"
+          ColumnDefinitions=".40*, .60*"
           Padding="10"
           RowSpacing="10"
           ColumnSpacing="10" >
 
-        <!-- Username Entry -->
-        <Label Text="Username:"
-               Grid.Row="0" />
+            <!-- Username Entry -->
+            <Label Text="Username:"
+                   Grid.Row="0" />
 
-        <Entry x:Name="usernameEntry"
-               Placeholder="please enter your username..."
-               Grid.Row="0"
-               Grid.Column="2"/>
+            <Entry x:Name="usernameEntry"
+                   Placeholder="please enter your username..."
+                   Grid.Row="0"
+                   Grid.Column="2"/>
 
-        <!-- Password Entry -->
-        <Label Text="Password:"
-               Grid.Row="1" />
+            <!-- Password Entry -->
+            <Label Text="Password:"
+                   Grid.Row="1" />
 
-        <Entry x:Name="passwordEntry"
-               Placeholder="please enter your password..."
-               Grid.Row="1"
-               Grid.Column="2"/>
+            <Entry x:Name="passwordEntry"
+                   Placeholder="please enter your password..."
+                   IsPassword="true"
+                   Grid.Row="1"
+                   Grid.Column="2"/>
 
-        <!-- Login Button -->
-        <Button x:Name="loginButton"
-                Grid.ColumnSpan="2"
-                Text="Login"
-                Grid.Row="2"/>
-    </Grid>
+            <!-- Login Button -->
+            <Button x:Name="loginButton"
+                    Clicked="loginButton_Clicked"
+                    Grid.ColumnSpan="2"
+                    Text="Login"
+                    Grid.Row="2"/>
 
 
+        </Grid>
 
+        <Grid RowDefinitions="Auto, Auto, Auto, Auto"
+              ColumnDefinitions=".40*, .60*"
+              Padding="10"
+              RowSpacing="10"
+              ColumnSpacing="10" >
 
+            <Label Text="Forgot Password"
+                   TextDecorations="Underline"/>
+
+            <Label Text="Register Account"
+                   TextDecorations="Underline"
+                   HorizontalTextAlignment="End"
+                   Grid.Column="1"/>
+
+        </Grid>
+    </VerticalStackLayout>
 
 </ContentPage>
