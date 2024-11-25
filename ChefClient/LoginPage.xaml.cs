@@ -12,4 +12,9 @@ public partial class LoginPage : ContentPage
         string inputUsername = usernameEntry.Text;
         string inputPassword = passwordEntry.Text;
     }
+
+    private async void onRegisterTapped(object sender, EventArgs e)
+    {
+        await Navigation.PushAsync(new RegisterPage());
+    }
 }

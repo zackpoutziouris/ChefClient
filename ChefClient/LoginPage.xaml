@@ -62,7 +62,11 @@
             <Label Text="Register Account"
                    TextDecorations="Underline"
                    HorizontalTextAlignment="End"
-                   Grid.Column="1"/>
+                   Grid.Column="1">
+                <Label.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="onRegisterTapped" />
+                </Label.GestureRecognizers>
+            </Label>
 
         </Grid>
     </VerticalStackLayout>
