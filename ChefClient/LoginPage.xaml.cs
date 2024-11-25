@@ -6,4 +6,10 @@ public partial class LoginPage : ContentPage
 	{
 		InitializeComponent();
 	}
+
+    private void loginButton_Clicked(object sender, EventArgs e)
+    {
+        string inputUsername = usernameEntry.Text;
+        string inputPassword = passwordEntry.Text;
+    }
 }
