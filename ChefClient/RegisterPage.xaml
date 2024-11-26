@@ -22,7 +22,8 @@
 
           <!-- Username Entry -->
           <Label Text="Username:"
-                 Grid.Row="0" />
+                 Grid.Row="0"
+                 VerticalTextAlignment="Center"/>
 
           <Entry x:Name="usernameEntry"
                  Placeholder="please enter your username..."
@@ -31,7 +32,8 @@
 
           <!-- Password Entry -->
           <Label Text="Password:"
-                 Grid.Row="1" />
+                 Grid.Row="1"
+                 VerticalTextAlignment="Center"/>
 
           <Entry x:Name="passwordEntry"
                  Placeholder="please enter your password..."
