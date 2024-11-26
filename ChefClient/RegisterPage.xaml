@@ -41,7 +41,7 @@
 
           <!-- Login Button -->
           <Button x:Name="registerButton"
-                  Clicked="registerButton_Clicked"
+                  Clicked="RegisterButton_Clicked"
                   Grid.ColumnSpan="2"
                   Text="Register"
                   Grid.Row="2"/>
