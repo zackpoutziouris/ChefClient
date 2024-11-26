@@ -17,4 +17,9 @@
         ContentTemplate="{DataTemplate local:RegisterPage}"
         Route="RegisterPage" />
 
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:HomePage}"
+        Route="HomePage" />
+
 </Shell>
