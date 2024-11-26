@@ -42,7 +42,7 @@
 
             <!-- Login Button -->
             <Button x:Name="loginButton"
-                    Clicked="loginButton_Clicked"
+                    Clicked="LoginButton_Clicked"
                     Grid.ColumnSpan="2"
                     Text="Login"
                     Grid.Row="2"/>
@@ -64,7 +64,7 @@
                    HorizontalTextAlignment="End"
                    Grid.Column="1">
                 <Label.GestureRecognizers>
-                    <TapGestureRecognizer Tapped="onRegisterTapped" />
+                    <TapGestureRecognizer Tapped="OnRegisterTapped" />
                 </Label.GestureRecognizers>
             </Label>
 

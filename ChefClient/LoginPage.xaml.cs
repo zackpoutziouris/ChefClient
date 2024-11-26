@@ -7,10 +7,25 @@ public partial class LoginPage : ContentPage
 		InitializeComponent();
 	}
 
-    private void LoginButton_Clicked(object sender, EventArgs e)
+    private async void LoginButton_Clicked(object sender, EventArgs e)
     {
         string inputUsername = usernameEntry.Text;
         string inputPassword = passwordEntry.Text;
+
+        User retrievedUser = await DatabaseManager.RetrieveUser(inputUsername);
+        if (retrievedUser == null)
+        {
+            await DisplayAlert("Error", "User not found.", "OK");
+        }
+        if (!PasswordManager.VerifyPassword(inputPassword, retrievedUser.Password))
+        {
+            await DisplayAlert("Error", "Incorrect password.", "OK");
+        }
+        else
+        {
+            await DisplayAlert("Success", "You have successfully logged in!", "OK");
+            ((App)Application.Current).MainPage = new HomePage(); //Set Home Page as new Navigation root
+        }
     }
 
     private async void OnRegisterTapped(object sender, EventArgs e)
