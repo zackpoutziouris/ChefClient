@@ -58,9 +58,6 @@
               RowSpacing="10"
               ColumnSpacing="10" >
 
-            <Label Text="Forgot Password"
-                   TextDecorations="Underline"/>
-
             <Label Text="Register Account"
                    TextDecorations="Underline"
                    HorizontalTextAlignment="End"
