@@ -25,7 +25,7 @@ public partial class LoginPage : ContentPage
         else
         {
             await DisplayAlert("Success", "You have successfully logged in!", "OK");
-            ((App)Application.Current).MainPage = new HomePage(); //Set Home Page as new Navigation root
+            await Shell.Current.GoToAsync("//HomePage"); //Set Home Page as new Navigation root
         }
     }
 
