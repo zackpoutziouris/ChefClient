@@ -16,6 +16,7 @@ public partial class LoginPage : ContentPage
         if (retrievedUser == null)
         {
             await DisplayAlert("Error", "User not found.", "OK");
+            return;
         }
         if (!PasswordManager.VerifyPassword(inputPassword, retrievedUser.Password))
         {
