@@ -18,6 +18,15 @@ public partial class RegisterPage : ContentPage
             Password = PasswordManager.HashPassword(passwordEntry.Text)
         };
 
+        //Checks user doesn't already exist
+        var retrievedUser = await DatabaseManager.RetrieveUser(inputUsername);
+        if(retrievedUser != null)
+        {
+            await DisplayAlert("Error", "There is already a user with this username. Please enter a different username.", "OK");
+            return;
+        }
+
+        //Saves user
         var result = await DatabaseManager.SaveUser(user);
         if (result > 0)
         {
