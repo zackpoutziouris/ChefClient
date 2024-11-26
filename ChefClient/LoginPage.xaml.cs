@@ -9,7 +9,7 @@ public partial class LoginPage : ContentPage
 
     private async void LoginButton_Clicked(object sender, EventArgs e)
     {
-        string inputUsername = usernameEntry.Text;
+        string inputUsername = usernameEntry.Text.Trim();
         string inputPassword = passwordEntry.Text;
 
         User retrievedUser = await DatabaseManager.RetrieveUser(inputUsername);

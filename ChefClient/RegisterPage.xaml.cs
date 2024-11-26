@@ -9,7 +9,7 @@ public partial class RegisterPage : ContentPage
 
     private async void RegisterButton_Clicked(object sender, EventArgs e)
 	{
-        string inputUsername = usernameEntry.Text;
+        string inputUsername = usernameEntry.Text.Trim();
         string inputPassword = passwordEntry.Text;
 
         var user = new User
