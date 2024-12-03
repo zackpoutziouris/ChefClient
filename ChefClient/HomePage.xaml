@@ -25,14 +25,25 @@
     
     <VerticalStackLayout>
 
-        <Grid RowDefinitions="Auto"
-          ColumnDefinitions=".40*, .60*"
+        <Grid RowDefinitions="Auto, Auto"
+          ColumnDefinitions=".50*, .50*"
           Padding="10"
           RowSpacing="10"
           ColumnSpacing="10">
             
             <!-- Page Content to go here -->
+            <Label Text="Navigation"
+                   Grid.ColumnSpan="2"
+                   HorizontalTextAlignment="Center" />
 
+            <Label Text="View and Manage Fridge Content"
+                   Grid.Row="1"
+                   Padding="10"
+                   HorizontalTextAlignment="Center">
+                <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="OnViewFridgeContentTapped" />
+                </Label.GestureRecognizers>
+            </Label>
         </Grid>
     </VerticalStackLayout>
 </ContentPage>

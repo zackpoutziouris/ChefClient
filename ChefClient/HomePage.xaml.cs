@@ -16,4 +16,9 @@ public partial class HomePage : ContentPage
             await Shell.Current.GoToAsync("//LoginPage"); //Set Login Page as new Navigation root
         }
     }
+
+    private async void OnViewFridgeContentTapped(object sender, TappedEventArgs e)
+    {
+        await Navigation.PushAsync(new FridgeContentsPage());
+    }
 }
