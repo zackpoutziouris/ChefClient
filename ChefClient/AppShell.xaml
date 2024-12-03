@@ -22,4 +22,8 @@
         ContentTemplate="{DataTemplate local:HomePage}"
         Route="HomePage" />
 
+    <ShellContent
+        Title="Fridge Contents"
+        ContentTemplate="{DataTemplate local:FridgeContentsPage}"
+        Route="FridgeContentsPage" />
 </Shell>
